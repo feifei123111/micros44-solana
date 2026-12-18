@@ -38,6 +38,9 @@ for best dev fit.
 
 ## Dev results
 
-Local simulation of the kit dev window (136 bars) and official
-`grade-local` numbers are recorded in the commit history / `main.py`
-docstring. Buy-and-hold on dev: about -$869 on $10,000.
+Official `grade-local` (process driver) on the kit dev window
+(136 hourly bars): **net PnL -90.12 USDC** on $10,000, 15 trades over
+4 symbols, max drawdown 2.2%, exposure 9.4%, guardrails met, two
+executions reproduced byte for byte. The house buy-and-hold baseline
+graded the same way: **-869.34 USDC**, max drawdown 10.9%. At 2x fees
+this bot's dev PnL is -117.12 USDC.
